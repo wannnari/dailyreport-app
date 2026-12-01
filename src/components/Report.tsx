@@ -71,6 +71,10 @@ export default function ReportForm({ report, setReport, showMessage }: Props) {
     "2026-10-12",
     "2026-11-03",
     "2026-11-23",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
   ];
 
   // 開始・終了時間のonChangeイベント
